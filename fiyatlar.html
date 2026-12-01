@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fiyatlar — Nova Demirbaş Takip ve Sayım Programı</title>
+  <meta name="description" content="Nova fiyatları: 7 gün ücretsiz deneme, Tekli, Ekip ve Ek paket lisansları. Aylık ya da yıllık ödeme; satın alma talebi formu." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/logo.png" />
+  <link rel="stylesheet" href="/ortak.css" />
+  <link rel="stylesheet" href="/fiyatlar.css" />
+</head>
+<body>
+  <header class="ust f-ust">
+    <div class="f-ic">
+      <div class="f-ust-satir">
+        <a class="marka f-marka" href="/">
+          <img class="logo" src="/logo.png" alt="" />
+          <div><span class="f-ad">Nova</span><div class="alt">Demirbaş Takip ve Sayım Programı</div></div>
+        </a>
+        <nav class="f-nav" aria-label="Site">
+          <a href="/">Ana sayfa</a>
+          <a href="/fiyatlar.html" aria-current="page">Fiyatlar</a>
+        </nav>
+      </div>
+      <h1>Fiyatlar</h1>
+      <p>7 gün ücretsiz deneyin; beğenirseniz ihtiyacınız kadar lisans alın. Fiyatlar ABD doları cinsindendir, KDV hariçtir.</p>
+      <div class="donem-secici" role="group" aria-label="Ödeme dönemi">
+        <button type="button" data-donem="aylik" aria-pressed="true">Aylık</button>
+        <button type="button" data-donem="yillik" aria-pressed="false">Yıllık</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="f-ic f-icerik">
+      <section class="paketler" aria-label="Paketler">
+        <article class="paket">
+          <div><h2>Ücretsiz deneme</h2><span class="paket-alt">7 gün, tüm özellikler açık</span></div>
+          <div class="fiyat"><span class="tutar">0 $</span><span class="birim">7 gün</span></div>
+          <ul class="liste">
+            <li>100 demirbaş</li>
+            <li>2 kullanıcı · 2 cihaz · 1 şube</li>
+            <li>Kredi kartı gerekmez; e-posta onayı yeterli</li>
+            <li>Süre bitince verileriniz silinmez, salt okunur kalır</li>
+          </ul>
+          <p class="kucuk-not">Programı indirin, Lisans ekranında “7 gün ücretsiz dene”yi seçin.</p>
+          <a class="f-dugme ikincil" href="/#indir">Programı indir</a>
+        </article>
+
+        <article class="paket">
+          <div><h2>Tekli</h2><span class="paket-alt">1 lisans · 1 kullanıcı</span></div>
+          <div class="fiyat-blok">
+            <div class="fiyat"><span class="tutar"><span data-fiyat="tekli">75</span> $</span><span class="birim" data-birim>/ ay + KDV</span></div>
+            <span class="fiyat-not" data-not="tekli">Yıllık ödemede 900 $</span>
+          </div>
+          <ul class="liste">
+            <li>Tek kullanıcılı işletmeler için</li>
+            <li>Tüm özellikler</li>
+          </ul>
+          <a class="f-dugme" href="#talep" data-sec="tekli">Satın alma talebi</a>
+        </article>
+
+        <article class="paket one-cikan">
+          <span class="rozet-one">En çok tercih edilen</span>
+          <div><h2>Ekip</h2><span class="paket-alt">4 lisans · 4 kullanıcı</span></div>
+          <div class="fiyat-blok">
+            <div class="fiyat"><span class="tutar"><span data-fiyat="ekip">200</span> $</span><span class="birim" data-birim>/ ay + KDV</span></div>
+            <span class="fiyat-not" data-not="ekip">Yıllık ödemede 2.400 $</span>
+          </div>
+          <ul class="liste">
+            <li>Lisans başına 50 $</li>
+            <li>Ek paketle büyür</li>
+            <li>Tüm özellikler</li>
+          </ul>
+          <a class="f-dugme vurgu" href="#talep" data-sec="ekip">Satın alma talebi</a>
+        </article>
+
+        <article class="paket">
+          <div><h2>Ek paket</h2><span class="paket-alt">+2 lisans · +2 kullanıcı</span></div>
+          <div class="fiyat-blok">
+            <div class="fiyat"><span class="tutar">+<span data-fiyat="ek">100</span> $</span><span class="birim" data-birim>/ ay + KDV</span></div>
+            <span class="fiyat-not" data-not="ek">Yıllık ödemede 1.200 $</span>
+          </div>
+          <ul class="liste">
+            <li>Ekip paketine eklenir</li>
+            <li>İhtiyacınız kadar ekleyin</li>
+          </ul>
+          <a class="f-dugme" href="#talep" data-sec="ek">Satın alma talebi</a>
+        </article>
+      </section>
+
+      <section class="f-kart" aria-labelledby="ozellik-baslik">
+        <h2 id="ozellik-baslik">Tüm paketlerde</h2>
+        <ul class="ozellikler">
+          <li>QR / barkod ile sayım</li>
+          <li>Lokasyon ve yer değişikliği takibi</li>
+          <li>Personel zimmeti</li>
+          <li>Müşteriye teslim ve tutanak</li>
+          <li>Amortisman, Excel ve PDF raporlar</li>
+          <li>Windows, Mac ve Android uygulaması</li>
+          <li>Veriler kendi sunucunuzda</li>
+          <li>Web üzerinden güncelleme</li>
+        </ul>
+      </section>
+
+      <section class="f-kart" id="talep" aria-labelledby="talep-baslik">
+        <h2 id="talep-baslik">Satın alma talebi</h2>
+        <p class="aciklama">Paket adetlerini ve firma bilgilerinizi girin. Talebiniz bize iletilir; ödeme için tarafınızla iletişime geçilecektir.</p>
+
+        <div class="basari" id="basari" role="status" hidden>
+          <strong>Talebiniz alındı, teşekkürler.</strong>
+          <span>Talebiniz info@novaart3d.com adresine iletildi. Ödeme ve lisans teslimi için en kısa sürede tarafınızla iletişime geçilecektir.</span>
+          <button type="button" class="f-dugme ikincil kucuk" id="yeni-talep">Yeni talep</button>
+        </div>
+
+        <form id="talep-formu" class="talep" novalidate>
+          <div class="talep-sol">
+            <fieldset>
+              <legend>Paketler</legend>
+              <div class="adet-satir" data-paket="tekli">
+                <div><strong>Tekli</strong><span class="paket-alt" data-alt="tekli">1 lisans · 1 kullanıcı · 75 $</span></div>
+                <div class="adet">
+                  <button type="button" data-degis="-1" aria-label="Tekli adedini azalt">−</button>
+                  <output aria-live="polite" data-adet>0</output>
+                  <button type="button" data-degis="1" aria-label="Tekli adedini artır">+</button>
+                </div>
+              </div>
+              <div class="adet-satir" data-paket="ekip">
+                <div><strong>Ekip</strong><span class="paket-alt" data-alt="ekip">4 lisans · 4 kullanıcı · 200 $</span></div>
+                <div class="adet">
+                  <button type="button" data-degis="-1" aria-label="Ekip adedini azalt">−</button>
+                  <output aria-live="polite" data-adet>1</output>
+                  <button type="button" data-degis="1" aria-label="Ekip adedini artır">+</button>
+                </div>
+              </div>
+              <div class="adet-satir" data-paket="ek">
+                <div><strong>Ek paket</strong><span class="paket-alt" data-alt="ek">+2 lisans · +2 kullanıcı · 100 $</span></div>
+                <div class="adet">
+                  <button type="button" data-degis="-1" aria-label="Ek paket adedini azalt">−</button>
+                  <output aria-live="polite" data-adet>0</output>
+                  <button type="button" data-degis="1" aria-label="Ek paket adedini artır">+</button>
+                </div>
+              </div>
+              <p class="uyari" id="ek-uyari" role="alert" hidden>Ek paket, Ekip paketine eklenir. Önce en az 1 Ekip paketi seçin.</p>
+              <div class="donem-radyo" role="radiogroup" aria-label="Ödeme dönemi">
+                <label><input type="radio" name="donem" value="aylik" checked /> Aylık ödeme</label>
+                <label><input type="radio" name="donem" value="yillik" /> Yıllık ödeme (12 ay)</label>
+              </div>
+            </fieldset>
+
+            <fieldset class="izgara">
+              <legend>Firma bilgileri</legend>
+              <label class="tam">Firma unvanı *<input name="unvan" required maxlength="250" autocomplete="organization" /></label>
+              <label>Vergi dairesi *<input name="vergiDairesi" required maxlength="100" /></label>
+              <label>Vergi / TC kimlik no *<input name="vergiNo" required inputmode="numeric" pattern="[0-9]{10,11}" maxlength="11" /></label>
+              <label class="tam">Adres<input name="adres" maxlength="400" autocomplete="street-address" /></label>
+              <label>İl<input name="il" maxlength="60" /></label>
+              <label>İlçe<input name="ilce" maxlength="60" /></label>
+            </fieldset>
+
+            <fieldset class="izgara">
+              <legend>İletişim bilgileri</legend>
+              <label>Ad soyad *<input name="adSoyad" required maxlength="100" autocomplete="name" /></label>
+              <label>E-posta *<input name="eposta" type="email" required maxlength="150" autocomplete="email" /></label>
+              <label>Telefon *<input name="telefon" type="tel" required maxlength="30" autocomplete="tel" /></label>
+              <label class="tam">Not<textarea name="not" rows="3" maxlength="1000" placeholder="ör. kaç şube, ne zaman başlamak istiyorsunuz"></textarea></label>
+              <label class="tuzak" aria-hidden="true">Web sitesi<input name="web" tabindex="-1" autocomplete="off" /></label>
+            </fieldset>
+          </div>
+
+          <aside class="ozet" aria-label="Talep özeti">
+            <h3>Özet</h3>
+            <div id="ozet-satirlar"></div>
+            <p class="bos" id="ozet-bos" hidden>Henüz paket seçmediniz.</p>
+            <div class="toplam">
+              <div><span id="toplam-etiket">Aylık toplam</span><strong><span id="toplam">200</span> $</strong></div>
+              <span class="kucuk-not">KDV hariç · <span id="kapasite">4 lisans · 4 kullanıcı</span></span>
+            </div>
+            <label class="onay">
+              <input type="checkbox" name="kvkk" required />
+              <span>Bilgilerimin bu satın alma talebi için işlenmesini ve benimle iletişime geçilmesini kabul ediyorum.</span>
+            </label>
+            <details class="aydinlatma">
+              <summary>Aydınlatma metni</summary>
+              <p>Veri sorumlusu NovaArt3D’dir (info@novaart3d.com). Bu formda verdiğiniz firma ve iletişim bilgileri yalnızca satın alma
+                talebinizi değerlendirmek, size teklif ve ödeme bilgisi iletmek ve lisansınızı tanımlamak amacıyla, açık rızanıza ve
+                sözleşmenin kurulması hukuki sebebine dayanarak işlenir; bu amaçlar dışında kullanılmaz ve satılmaz. Bilgiler, yurt dışında
+                bulunan e-posta (Resend) ve veritabanı (Supabase) hizmetleri aracılığıyla aktarılır ve saklanır. KVKK’nın 11. maddesindeki
+                haklarınız (bilgi alma, düzeltme, silme vb.) için info@novaart3d.com adresine yazabilirsiniz.</p>
+            </details>
+            <p class="uyari" id="form-hata" role="alert" hidden></p>
+            <button type="submit" class="f-dugme vurgu buyuk" id="gonder">Talebi gönder</button>
+            <p class="kucuk-not">Talebiniz info@novaart3d.com adresine iletilir. Ödeme için tarafınızla iletişime geçilecektir.</p>
+          </aside>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>Nova · <a href="https://novaart3d.com">NovaArt3D</a> · <a href="mailto:info@novaart3d.com">info@novaart3d.com</a></footer>
+  <script src="/fiyatlar.js"></script>
+</body>
+</html>
