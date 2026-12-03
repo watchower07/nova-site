@@ -39,3 +39,10 @@ footer a { color: inherit; }
 .ust-baglanti { font-size: 15px !important; margin-top: 14px !important; }
 .ust-baglanti a { color: #fff; font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--turuncu); padding-bottom: 1px; }
 .ust-baglanti a:hover { color: #FFD3B0; }
+
+/* Üst menü (Ana sayfa / Fiyatlar): bütün sayfalarda */
+.f-ust-satir { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.f-nav { display: flex; gap: 4px; flex-wrap: wrap; }
+.f-nav a { color: #DCE6F2; text-decoration: none; padding: 10px 14px; border-radius: 10px; font-weight: 600; font-size: 15px; }
+.f-nav a:hover { color: #fff; background: rgba(255,255,255,.08); }
+.f-nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,.14); }
