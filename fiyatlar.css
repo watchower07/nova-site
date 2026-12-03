@@ -92,4 +92,16 @@ fieldset.izgara { display: grid; grid-template-columns: repeat(auto-fit, minmax(
 .uyari { margin: 0; font-size: 14px; color: #9A3A0A; background: #FDEBDD; padding: 8px 12px; border-radius: 10px; }
 .basari { background: #DFF3E6; border: 1px solid #A8DDBA; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 8px; color: #17283B; }
 .basari strong { font-size: 20px; color: #1F6B3A; }
+/* Yeni yıl kampanyası */
+.kampanya-bant { margin-top: 18px !important; display: inline-flex; flex-direction: column; gap: 2px; background: rgba(224,112,28,.18);
+  border: 1px solid rgba(245,154,74,.55); border-radius: 14px; padding: 12px 16px; color: #fff; }
+.kampanya-bant strong { color: #FFC48E; font-size: 17px; }
+.kampanya-bant span { color: #DCE6F2; font-size: 14px; }
+.rozet-indirim { position: absolute; top: 18px; right: 18px; background: #C0392B; color: #fff; font-size: 12px; font-weight: 800;
+  padding: 4px 10px; border-radius: 999px; letter-spacing: .02em; }
+.eski-fiyat { font-size: 14px; color: var(--soluk); }
+.eski-fiyat s { text-decoration-thickness: 2px; text-decoration-color: #C0392B; }
+.ozet-indirim { display: flex; flex-direction: column; gap: 6px; border-top: 1px dashed var(--cizgi); padding-top: 10px; }
+.ozet-indirim .ozet-satir { font-size: 14px; color: var(--soluk); }
+.ozet-indirim .indirim span:last-child { color: #1F8A4C; }
 [hidden] { display: none !important; }

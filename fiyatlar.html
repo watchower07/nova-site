@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fiyatlar — Nova Demirbaş Takip ve Sayım Programı</title>
-  <meta name="description" content="Nova fiyatları: 7 gün ücretsiz deneme, Tekli, Ekip ve Ek paket lisansları. Aylık ya da yıllık ödeme; satın alma talebi formu." />
+  <meta name="description" content="Nova fiyatları: yeni yıl kampanyası, 31.12.2026'ya kadar tüm paketler yarı fiyatına. 7 gün ücretsiz deneme, Tekli, Ekip ve Ek paket lisansları." />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/logo.png" />
   <link rel="stylesheet" href="/ortak.css" />
@@ -25,6 +25,8 @@
       </div>
       <h1>Fiyatlar</h1>
       <p>7 gün ücretsiz deneyin; beğenirseniz ihtiyacınız kadar lisans alın. Fiyatlar ABD doları cinsindendir, KDV hariçtir.</p>
+      <p class="kampanya-bant"><strong>Yeni yıl kampanyası: tüm paketler yarı fiyatına.</strong>
+        <span>İndirimli fiyatlar <b data-kampanya-bitis>31.12.2026</b> tarihine kadar verilen satın alma taleplerinde geçerlidir.</span></p>
       <div class="donem-secici" role="group" aria-label="Ödeme dönemi">
         <button type="button" data-donem="aylik" aria-pressed="true">Aylık</button>
         <button type="button" data-donem="yillik" aria-pressed="false">Yıllık</button>
@@ -49,10 +51,12 @@
         </article>
 
         <article class="paket">
+          <span class="rozet-indirim">%50 indirim</span>
           <div><h2>Tekli</h2><span class="paket-alt">1 lisans · 1 kullanıcı</span></div>
           <div class="fiyat-blok">
+            <span class="eski-fiyat">Normal fiyat <s><span data-liste="tekli">150</span> $</s></span>
             <div class="fiyat"><span class="tutar"><span data-fiyat="tekli">75</span> $</span><span class="birim" data-birim>/ ay + KDV</span></div>
-            <span class="fiyat-not" data-not="tekli">Yıllık ödemede 900 $</span>
+            <span class="fiyat-not" data-not="tekli">Yıllık ödemede 900 $ (normalde 1.800 $)</span>
           </div>
           <ul class="liste">
             <li>Tek kullanıcılı işletmeler için</li>
@@ -63,13 +67,15 @@
 
         <article class="paket one-cikan">
           <span class="rozet-one">En çok tercih edilen</span>
+          <span class="rozet-indirim">%50 indirim</span>
           <div><h2>Ekip</h2><span class="paket-alt">4 lisans · 4 kullanıcı</span></div>
           <div class="fiyat-blok">
+            <span class="eski-fiyat">Normal fiyat <s><span data-liste="ekip">400</span> $</s></span>
             <div class="fiyat"><span class="tutar"><span data-fiyat="ekip">200</span> $</span><span class="birim" data-birim>/ ay + KDV</span></div>
-            <span class="fiyat-not" data-not="ekip">Yıllık ödemede 2.400 $</span>
+            <span class="fiyat-not" data-not="ekip">Yıllık ödemede 2.400 $ (normalde 4.800 $)</span>
           </div>
           <ul class="liste">
-            <li>Lisans başına 50 $</li>
+            <li>Kampanyada lisans başına 50 $</li>
             <li>Ek paketle büyür</li>
             <li>Tüm özellikler</li>
           </ul>
@@ -77,10 +83,12 @@
         </article>
 
         <article class="paket">
+          <span class="rozet-indirim">%50 indirim</span>
           <div><h2>Ek paket</h2><span class="paket-alt">+2 lisans · +2 kullanıcı</span></div>
           <div class="fiyat-blok">
+            <span class="eski-fiyat">Normal fiyat <s>+<span data-liste="ek">200</span> $</s></span>
             <div class="fiyat"><span class="tutar">+<span data-fiyat="ek">100</span> $</span><span class="birim" data-birim>/ ay + KDV</span></div>
-            <span class="fiyat-not" data-not="ek">Yıllık ödemede 1.200 $</span>
+            <span class="fiyat-not" data-not="ek">Yıllık ödemede 1.200 $ (normalde 2.400 $)</span>
           </div>
           <ul class="liste">
             <li>Ekip paketine eklenir</li>
@@ -173,9 +181,14 @@
             <h3>Özet</h3>
             <div id="ozet-satirlar"></div>
             <p class="bos" id="ozet-bos" hidden>Henüz paket seçmediniz.</p>
+            <div class="ozet-indirim" id="ozet-indirim">
+              <div class="ozet-satir"><span>Normal fiyat</span><span><s><span id="liste-toplam">400</span> $</s></span></div>
+              <div class="ozet-satir indirim"><span>Yeni yıl indirimi (%50)</span><span>−<span id="indirim">200</span> $</span></div>
+            </div>
             <div class="toplam">
               <div><span id="toplam-etiket">Aylık toplam</span><strong><span id="toplam">200</span> $</strong></div>
               <span class="kucuk-not">KDV hariç · <span id="kapasite">4 lisans · 4 kullanıcı</span></span>
+              <span class="kucuk-not">Kampanya fiyatı 31.12.2026 tarihine kadar verilen taleplerde geçerlidir.</span>
             </div>
             <label class="onay">
               <input type="checkbox" name="kvkk" required />

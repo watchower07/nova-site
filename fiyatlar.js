@@ -3,7 +3,10 @@
 (function () {
   "use strict";
   var ADRES = "https://lwjgyuhbxeufwhmjarng.supabase.co/functions/v1/nova-satis-talebi";
+  // Yeni yıl kampanyası: FIYAT kampanya (satış) fiyatı, LISTE normal fiyat (üstü çizili gösterilir). Sunucu FIYAT ile hesaplar.
+  // Kampanya 31.12.2026'da biter; sonra LISTE ile FIYAT ve sunucudaki nova-satis-talebi fiyatları birlikte güncellenmeli.
   var FIYAT = { tekli: 75, ekip: 200, ek: 100 };
+  var LISTE = { tekli: 150, ekip: 400, ek: 200 };
   var AD = { tekli: "Tekli", ekip: "Ekip", ek: "Ek paket" };
   var ALT = { tekli: "1 lisans · 1 kullanıcı", ekip: "4 lisans · 4 kullanıcı", ek: "+2 lisans · +2 kullanıcı" };
   var LISANS = { tekli: 1, ekip: 4, ek: 2 };
@@ -23,19 +26,21 @@
     Object.keys(FIYAT).forEach(function (k) {
       var f = $('[data-fiyat="' + k + '"]'); if (f) f.textContent = para(FIYAT[k] * c);
       var n = $('[data-not="' + k + '"]');
-      if (n) n.textContent = durum.yillik ? "Aylık " + FIYAT[k] + " $ × 12 ay" : "Yıllık ödemede " + para(FIYAT[k] * 12) + " $";
+      if (n) n.textContent = durum.yillik ? "Aylık " + FIYAT[k] + " $ × 12 ay" : "Yıllık ödemede " + para(FIYAT[k] * 12) + " $ (normalde " + para(LISTE[k] * 12) + " $)";
+      var l = $('[data-liste="' + k + '"]'); if (l) l.textContent = para(LISTE[k] * c);
       var a = $('[data-alt="' + k + '"]'); if (a) a.textContent = ALT[k] + " · " + para(FIYAT[k] * c) + " $";
       var o = $('[data-paket="' + k + '"] [data-adet]'); if (o) o.textContent = durum.adet[k];
     });
 
     var kutu = $("#ozet-satirlar");
     kutu.textContent = "";
-    var toplam = 0, lisans = 0;
+    var toplam = 0, liste = 0, lisans = 0;
     Object.keys(FIYAT).forEach(function (k) {
       var n = durum.adet[k];
       if (!n) return;
       var tutar = n * FIYAT[k] * c;
       toplam += tutar;
+      liste += n * LISTE[k] * c;
       lisans += n * LISANS[k];
       var s = document.createElement("div");
       s.className = "ozet-satir";
@@ -45,6 +50,9 @@
     });
     $("#ozet-bos").hidden = toplam > 0;
     $("#toplam").textContent = para(toplam);
+    $("#ozet-indirim").hidden = toplam === 0;
+    $("#liste-toplam").textContent = para(liste);
+    $("#indirim").textContent = para(liste - toplam);
     $("#toplam-etiket").textContent = durum.yillik ? "Yıllık toplam" : "Aylık toplam";
     $("#kapasite").textContent = lisans + " lisans · " + lisans + " kullanıcı";
     $("#ek-uyari").hidden = !(durum.adet.ek > 0 && durum.adet.ekip === 0);
