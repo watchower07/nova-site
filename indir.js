@@ -3,10 +3,10 @@
 (function () {
   var c = window.NOVA || {};
   var ua = navigator.userAgent || "";
-  var platform = /android/i.test(ua) ? "android" : /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && "ontouchend" in document) ? "ios" : "windows";
+  var platform = /android/i.test(ua) ? "android" : /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && "ontouchend" in document) ? "ios" : /macintosh/i.test(ua) ? "mac" : "windows";
 
   function uygula(k, ilk) {
-    ["android", "ios", "windows"].forEach(function (p) {
+    ["android", "ios", "windows", "mac"].forEach(function (p) {
       var a = document.getElementById("indir-" + p);
       if (!a) return;
       var s = a.querySelector("small");
@@ -36,7 +36,7 @@
     js.onload = function () {
       var son = window.NOVA_SON;
       if (!son || !son.surum) return;
-      uygula({ android: son.android || c.android, ios: c.ios, windows: son.windows || c.windows }, false);
+      uygula({ android: son.android || c.android, ios: c.ios, windows: son.windows || c.windows, mac: son.mac || c.mac }, false);
     };
     document.head.appendChild(js);
   }

@@ -7,7 +7,7 @@
   <meta name="description" content="Oteller ve işletmeler için QR etiketli demirbaş ve stok sayım programı. Telefon, tablet ve bilgisayarda çalışır." />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/logo.png" />
-  <link rel="stylesheet" href="/ortak.css?v=20261203" />
+  <link rel="stylesheet" href="/ortak.css?v=20261222" />
 </head>
 <body>
   <header class="ust">
@@ -52,6 +52,10 @@
             <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3v-6zm0 13l7.5 1v-7H3v6zm8.5 1.15L21 21v-8.5h-9.5v7.15zM11.5 4.35V11.5H21V3l-9.5 1.35z"/></svg>
             <span>Windows<small>Sunucu ve masaüstü kurulumu</small></span>
           </a>
+          <a class="dugme" id="indir-mac" href="#">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.5 4A1.5 1.5 0 0 0 4 5.5V16h16V5.5A1.5 1.5 0 0 0 18.5 4h-13zM6 6h12v8H6V6zM1.5 17.5h21v.75A1.75 1.75 0 0 1 20.75 20H3.25a1.75 1.75 0 0 1-1.75-1.75v-.75z"/></svg>
+            <span>macOS<small>Mac uygulaması (DMG)</small></span>
+          </a>
         </div>
       </section>
       <section class="kart">
@@ -62,11 +66,21 @@
           <li>Kurulumdan sonra uygulamayı açın; sunucu bağlantı kodunu (QR) okutun.</li>
         </ol>
       </section>
+      <section class="kart">
+        <h2>Mac'te kurulum</h2>
+        <p>Mac uygulaması, işletmenizin Windows'taki Nova sunucusuna bağlanır. Apple Silicon ve Intel Mac'ler içindir.</p>
+        <ol>
+          <li>DMG dosyasını indirip açın; Nova simgesini "Uygulamalar" klasörüne sürükleyin.</li>
+          <li>Nova'yı açın. "Geliştirici doğrulanamadı" uyarısı çıkarsa "Bitti" ile kapatın.</li>
+          <li>Sistem Ayarları › Gizlilik ve Güvenlik bölümünün en altında, Nova satırındaki "Yine de Aç" düğmesine basın ve Mac şifrenizi girin. Bu izin bir kez verilir.</li>
+          <li>Nova açılınca yöneticinizden aldığınız sunucu adresini girin.</li>
+        </ol>
+      </section>
     </div>
   </main>
   <footer>Nova · <a href="/fiyatlar.html">Fiyatlar</a> · NovaArt3D</footer>
-  <script src="/yapilandirma.js"></script>
-  <script src="/indir.js"></script>
+  <script src="/yapilandirma.js?v=20261222"></script>
+  <script src="/indir.js?v=20261222"></script>
   <script>
     // Tarayıcılar sesli otomatik oynatmaya izin vermez: video sessiz başlar, düğme sesi ve denetimleri açar
     (function () {
