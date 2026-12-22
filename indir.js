@@ -23,7 +23,8 @@
       }
       if (ilk && p === platform && !document.body.hasAttribute("data-vurgusuz")) {
         a.classList.add("ana");
-        a.parentNode.insertBefore(a, a.parentNode.firstChild);
+        // macOS yerinde kalır (Windows'un yanında); diğerleri başa alınır
+        if (p !== "mac") a.parentNode.insertBefore(a, a.parentNode.firstChild);
       }
     });
   }
