@@ -22,7 +22,7 @@ main { padding: 0 16px 48px; }
 .ses:focus-visible { outline: 3px solid var(--turuncu); outline-offset: 2px; }
 .kart h2 { margin: 0 0 6px; font-size: 18px; }
 .kart p { margin: 0 0 14px; color: var(--soluk); font-size: 15px; }
-.dugmeler { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.dugmeler { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .dugme { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 10px 16px; border-radius: 12px; text-decoration: none;
          border: 1px solid var(--cizgi); color: var(--yazi); background: var(--kart); font-weight: 600; }
 .dugme:hover { border-color: var(--mavi); }

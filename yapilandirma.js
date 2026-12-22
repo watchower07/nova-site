@@ -4,6 +4,7 @@ window.NOVA = {
   android: "https://indir.novaart3d.com/Nova_1.1.14.apk",
   ios: "",
   windows: "https://indir.novaart3d.com/Nova_Kurulum_1.1.14.exe",
+  mac: "https://indir.novaart3d.com/Nova_1.1.32.dmg",
   surum: "1.1.14",
   sonSurumAdresi: "https://indir.novaart3d.com/son.js",
 };
